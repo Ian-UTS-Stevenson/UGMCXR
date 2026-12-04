@@ -8,6 +8,8 @@ https://docs.google.com/document/d/1ZM76f2YnfogTa5uECFVYWAuyfR_e0pRH3k4GwF_ATmg/
 ## Google Docs Final Search Terms
 https://docs.google.com/document/d/1TwYkX2G95LZDOB1lMdFAzIwSvdKGNiZpYvv8I_TRvrI/edit?usp=sharing
 
+Table of search terms: [SearchTerms.md](SearchTerms.md)
+
 ## Fourth meeting
 
 Next steps:
