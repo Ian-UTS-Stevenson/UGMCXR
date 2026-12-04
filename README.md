@@ -2,8 +2,18 @@
 ## Zotero
 https://www.zotero.org/groups/6759060/ugmcxr/library
 
-## Google Docs Draft
+## Google Docs Paper Draft
 https://docs.google.com/document/d/1ZM76f2YnfogTa5uECFVYWAuyfR_e0pRH3k4GwF_ATmg/edit?usp=sharing
+
+## Google Docs Final Search Terms
+https://docs.google.com/document/d/1TwYkX2G95LZDOB1lMdFAzIwSvdKGNiZpYvv8I_TRvrI/edit?usp=sharing
+
+## Fourth meeting
+
+Next steps:
+1. Continue Test search terms and refine as needed in all databases
+2. Setup JBI-SUMARI and understand the process of importing and conducting the screening through it
+3. Send Ian email Friday afternoon confirming update
 
 ## Third meeting
 
