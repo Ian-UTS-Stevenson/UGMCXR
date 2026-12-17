@@ -10,6 +10,14 @@ https://docs.google.com/document/d/1TwYkX2G95LZDOB1lMdFAzIwSvdKGNiZpYvv8I_TRvrI/
 
 Table of search terms: [SearchTerms.md](SearchTerms.md)
 
+## 2026-12-17 Thu 11:39 am
+* some missing papers in initial screening - missing some search terms around "gesture" & "embodied"
+* New JBISUMARI project - now 995 hits
+* Next: how to collect data, what to extract, how to extract
+* look further at JBI qualitative tools - consider other qual approaches (NVivo)
+Q: What about AI search? - yes, next
+
+
 ## Fourth meeting
 
 Next steps:
