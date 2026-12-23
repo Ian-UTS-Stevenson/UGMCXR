@@ -8,9 +8,13 @@ This file will keep record of billed hours for the casual contract.
 
 30/11 - 7 hrs (draft and test search terms across databases, set up JBI SUMARI)
 
-3/11 - 7 hrs (finalise search terms and databases, conduct searches and download RIS exports)
+3/12 - 7 hrs (finalise search terms and databases, conduct searches and download RIS exports)
 
-4/11 - 7 hrs (import into JBI SUMARI, begin deduplication and stage 1 screening)
+4/12 - 7 hrs (import into JBI SUMARI, begin deduplication and stage 1 screening)
 
-TOTAL Billed hrs = 42
-TOTAL Remaining hrs = 77 / 119
+11/12 - 7 hrs (issue with previous search - rework search terms and conduct test searches)
+
+16/12 - 7 hrs (import new search into JBI SUMARI, begin deduplication and stage 1 screening)
+
+TOTAL Billed hrs = 56
+TOTAL Remaining hrs = 63 / 119
