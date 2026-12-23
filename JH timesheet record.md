@@ -16,5 +16,7 @@ This file will keep record of billed hours for the casual contract.
 
 16/12 - 7 hrs (import new search into JBI SUMARI, begin deduplication and stage 1 screening)
 
-TOTAL Billed hrs = 56
-TOTAL Remaining hrs = 63 / 119
+18/12 - 7 hrs (Finish stage 1 screening, begin stage 2 screening)
+
+TOTAL Billed hrs = 63
+TOTAL Remaining hrs = 56 / 119
